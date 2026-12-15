@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file>flecha_abajo.svg</file>
+        <file>flecha_arriba.svg</file>
+    </qresource>
+</RCC>

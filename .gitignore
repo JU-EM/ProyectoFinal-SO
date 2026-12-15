@@ -1,0 +1,4 @@
+build/
+src/pruebas/prueba_fase1
+src/pruebas/prueba_fase2
+*.o

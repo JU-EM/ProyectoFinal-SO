@@ -1,0 +1,18 @@
+# Estilo del proyecto: código claro, una instrucción por línea
+BasedOnStyle: LLVM
+IndentWidth: 4
+ColumnLimit: 115
+AccessModifierOffset: -4
+IndentCaseLabels: false
+PointerAlignment: Left
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+AllowShortBlocksOnASingleLine: Never
+AllowShortCaseLabelsOnASingleLine: false
+AllowShortFunctionsOnASingleLine: Inline
+AllowShortLambdasOnASingleLine: Inline
+InsertBraces: true
+ReflowComments: false
+SortIncludes: Never
+AlignTrailingComments: true
+SpacesBeforeTrailingComments: 2
