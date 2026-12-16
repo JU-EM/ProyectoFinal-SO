@@ -7,6 +7,6 @@ int main(int argc, char* argv[]) {
     Tema::aplicar(app);            // fuente Roboto + hoja de estilo
     VentanaPrincipal ventana;
     ventana.show();
-    return app.exec();  // la ventana vive hasta que la cierras
+    return app.exec();  // la ventana vive hasta que la cierras 
 }
 
