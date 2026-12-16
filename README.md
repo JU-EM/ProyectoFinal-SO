@@ -9,5 +9,4 @@ carga aleatoria.
 4. Presione Simular. Se abre la página de simulación.
 5. Recorra el tiempo con Reproducir, con el deslizador o con un clic sobre los gráficos.
 6. Consulte los tiempos y la comparación de políticas en Resultados.
-7. Use Exportar imagen para guardar la página actual en PNG..
-8. 
+7. Use Exportar imagen para guardar la página actual en PNG.
