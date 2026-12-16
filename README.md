@@ -1,4 +1,5 @@
-Manual de usuario breve
+Manual de usuario breve del conpilador
+
 Instalación. Se necesita un compilador con C++17, CMake 3.16 o superior y Qt 6 (módulos
 Widgets y Svg).
 Uso
